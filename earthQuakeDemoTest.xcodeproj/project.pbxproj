@@ -6,8 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		CBF969562FDDD142007AC980 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CB6141AE2FDC181100D73C1C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CB6141B52FDC181100D73C1C;
+			remoteInfo = earthQuakeDemoTest;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		CB6141B62FDC181100D73C1C /* earthQuakeDemoTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = earthQuakeDemoTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CBF969522FDDD141007AC980 /* earthQuakeDemoTestTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = earthQuakeDemoTestTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -29,10 +40,22 @@
 			path = earthQuakeDemoTest;
 			sourceTree = "<group>";
 		};
+		CBF969532FDDD142007AC980 /* earthQuakeDemoTestTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = earthQuakeDemoTestTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		CB6141B32FDC181100D73C1C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CBF9694F2FDDD141007AC980 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -46,6 +69,7 @@
 			isa = PBXGroup;
 			children = (
 				CB6141B82FDC181100D73C1C /* earthQuakeDemoTest */,
+				CBF969532FDDD142007AC980 /* earthQuakeDemoTestTests */,
 				CB6141B72FDC181100D73C1C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -54,6 +78,7 @@
 			isa = PBXGroup;
 			children = (
 				CB6141B62FDC181100D73C1C /* earthQuakeDemoTest.app */,
+				CBF969522FDDD141007AC980 /* earthQuakeDemoTestTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -83,6 +108,29 @@
 			productReference = CB6141B62FDC181100D73C1C /* earthQuakeDemoTest.app */;
 			productType = "com.apple.product-type.application";
 		};
+		CBF969512FDDD141007AC980 /* earthQuakeDemoTestTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CBF9695A2FDDD142007AC980 /* Build configuration list for PBXNativeTarget "earthQuakeDemoTestTests" */;
+			buildPhases = (
+				CBF9694E2FDDD141007AC980 /* Sources */,
+				CBF9694F2FDDD141007AC980 /* Frameworks */,
+				CBF969502FDDD141007AC980 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CBF969572FDDD142007AC980 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CBF969532FDDD142007AC980 /* earthQuakeDemoTestTests */,
+			);
+			name = earthQuakeDemoTestTests;
+			packageProductDependencies = (
+			);
+			productName = earthQuakeDemoTestTests;
+			productReference = CBF969522FDDD141007AC980 /* earthQuakeDemoTestTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -95,6 +143,10 @@
 				TargetAttributes = {
 					CB6141B52FDC181100D73C1C = {
 						CreatedOnToolsVersion = 26.3;
+					};
+					CBF969512FDDD141007AC980 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = CB6141B52FDC181100D73C1C;
 					};
 				};
 			};
@@ -113,12 +165,20 @@
 			projectRoot = "";
 			targets = (
 				CB6141B52FDC181100D73C1C /* earthQuakeDemoTest */,
+				CBF969512FDDD141007AC980 /* earthQuakeDemoTestTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		CB6141B42FDC181100D73C1C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CBF969502FDDD141007AC980 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -135,7 +195,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		CBF9694E2FDDD141007AC980 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CBF969572FDDD142007AC980 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CB6141B52FDC181100D73C1C /* earthQuakeDemoTest */;
+			targetProxy = CBF969562FDDD142007AC980 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		CB6141CA2FDC181400D73C1C /* Debug */ = {
@@ -150,7 +225,6 @@
 				INFOPLIST_FILE = earthQuakeDemoTest/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -158,7 +232,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = aaa.earthQuakeDemoTest;
+				PRODUCT_BUNDLE_IDENTIFIER = aaa.earthQuakeDemo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -182,7 +256,6 @@
 				INFOPLIST_FILE = earthQuakeDemoTest/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -190,7 +263,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = aaa.earthQuakeDemoTest;
+				PRODUCT_BUNDLE_IDENTIFIER = aaa.earthQuakeDemo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -323,6 +396,48 @@
 			};
 			name = Release;
 		};
+		CBF969582FDDD142007AC980 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W9NL22UZBN;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = aaa.earthQuakeDemoTestTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/earthQuakeDemoTest.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/earthQuakeDemoTest";
+			};
+			name = Debug;
+		};
+		CBF969592FDDD142007AC980 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W9NL22UZBN;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = aaa.earthQuakeDemoTestTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/earthQuakeDemoTest.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/earthQuakeDemoTest";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -340,6 +455,15 @@
 			buildConfigurations = (
 				CB6141CA2FDC181400D73C1C /* Debug */,
 				CB6141CB2FDC181400D73C1C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CBF9695A2FDDD142007AC980 /* Build configuration list for PBXNativeTarget "earthQuakeDemoTestTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CBF969582FDDD142007AC980 /* Debug */,
+				CBF969592FDDD142007AC980 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
